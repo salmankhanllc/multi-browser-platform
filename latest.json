@@ -1,7 +1,1 @@
-{
-  "appUpdateSha256": "74fca3904f9a386b390be07d7634d3c17b2609f063e4a89a0af8197a95ca7cda",
-  "appUpdateUrl": "https://raw.githubusercontent.com/salmankhanllc/multi-browser-platform/main/app-update.zip",
-  "downloadUrl": "https://github.com/salmankhanllc/multi-browser-platform/releases",
-  "notes": "Phones now keep a real phone's shape: each phone is fitted tall inside its grid cell (the page keeps the device's exact proportions) and phones line up in one tall row on your screen, like real phones - no more wide stretched slabs. Android Phones: LDPlayer detection is much wider (registry, other drives, leidian and Program Files folders) plus a new 'Find LDPlayer myself' button if your install is somewhere unusual - and when LDPlayer is not installed, the dead Launch/Quit/Add buttons are now hidden.",
-  "version": "2.2.4"
-}
+{"appUpdateSha256":"3eb4653985c7b3d84480f0d8126ec99c114936ae01ef4204ee391009a51f21c8","appUpdateUrl":"https://raw.githubusercontent.com/salmankhanllc/multi-browser-platform/main/app-update.zip","downloadUrl":"https://github.com/salmankhanllc/multi-browser-platform/releases","notes":"Real Android control for your LDPlayer phones, in the Android Phones section: install an app from an .apk file on any phone, take a screenshot of a running phone (saved on this PC, with an Open screenshots folder button), tap Details to see a phone's model, Android version, resolution and DPI, and use Settings on a stopped phone to change its resolution, DPI, CPU cores and memory.","version":"2.2.5"}

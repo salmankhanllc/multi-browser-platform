@@ -1,7 +1,7 @@
 {
-  "version": "2.2.1",
-  "notes": "Fixes: a second phone window no longer covers the first (phones open side by side, cascaded), phone windows look like real phones (no desktop menu bar, phone status bar with clock), update errors are plain friendly messages, and the app now starts with a ready Personal workspace and a Google tab on first run.",
+  "version": "2.2.2",
+  "notes": "Phones now open fully side by side in a row across your screen (no more hiding behind each other), phone windows are frameless and look like real phones with their own minimize button, the main window's old File/Edit menu bar is gone, and the header now shows the real version you are running.",
   "downloadUrl": "https://github.com/salmankhanllc/multi-browser-platform/releases",
   "appUpdateUrl": "https://raw.githubusercontent.com/salmankhanllc/multi-browser-platform/main/app-update.zip",
-  "appUpdateSha256": "007b72c7c16f8994d60e5e5ed7bb2db2fa132f404d50b048314f748aa805e39f"
+  "appUpdateSha256": "573b2beb2596ffc99092f2d19caaa8bdb7252664ae72215c125e4fbae76995fc"
 }

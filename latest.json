@@ -1,7 +1,7 @@
 {
-  "appUpdateSha256": "37848c648656b9751bee1e3a6476e5c57a7924463c4fb0b8acbf92be35594337",
+  "appUpdateSha256": "6f88e1b3247395d17e5c284ca83da3184c7b6a71813251453ae1f1fa081f2af7",
   "appUpdateUrl": "https://raw.githubusercontent.com/salmankhanllc/multi-browser-platform/main/app-update.zip",
   "downloadUrl": "https://github.com/salmankhanllc/multi-browser-platform/releases",
-  "notes": "The ChatGPT Challenge release \u2014 five steps in one update. Step 1: Secure Vault \u2014 a real password generator plus an encrypted credential vault (scrypt + AES-256-GCM, master password, search, reveal, change master). Step 2: Authorized Gmail \u2014 manage your own Gmail through Google's official OAuth sign-in (inbox, search, labels, mark read, archive; token protected by Windows encryption). Step 3: Emulator Manager polish \u2014 Reboot button for LDPlayer phones, fleet summary (running/stopped), running phones listed first. Step 4: Dashboard polish \u2014 a platform Overview line for every module, activity log filter + export, recent errors inside the app, and total CPU/RAM for all running phones. Step 5: Workflows + Extensions \u2014 build named routines across modules (launch a phone, wait, screenshot, check Gmail) that run in order and stop at the first failure, plus module on/off switches and extension manifest import. 573 automated checks pass (468 smoke + 105 dedicated).",
-  "version": "2.2.12"
+  "notes": "The Solar Orbit redesign \u2014 the whole app now wears the FBDash face you approved: porcelain warm surfaces, the solar coral-to-amber gradient on buttons, badges and the brand sun, white cards with big soft corners, and ONE ink-black hero card on the Dashboard whose Orbit Ring fills with the share of your Android phones that are running, with a SYSTEMS ACTIVE pill. The dark theme is the same design in ink. Everything underneath is unchanged \u2014 Vault, Gmail, LDPlayer phones, Workflows and Extensions work exactly as in v2.2.12. 583 automated checks pass (478 smoke + 105 dedicated).",
+  "version": "2.3.0"
 }
